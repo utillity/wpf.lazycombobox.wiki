@@ -28,5 +28,5 @@ The delegate has the following signature `void OnFilter(LookupContext ctx)`. The
 How can I block the user from being able to enter text?
 > Set the `IsEditable` property to `False`
 
-The SelectedItem is reset to NULL, when the dropdown is opened
+`SelectedItem` is reset to NULL, when the dropdown is opened
 > this occurs if the LazyComboBox cannot find (by using .Equals()) a match within the ItemsSource (either assigned directly or supplied by the LookupAction). Make sure you have overwritten .Equals() in your class.
